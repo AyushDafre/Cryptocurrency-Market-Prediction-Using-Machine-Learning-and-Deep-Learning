@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Quant — Crypto ML & Deep Learning Workbench",
+  "description": "End-to-end cryptocurrency price forecasting and anomaly detection platform powered by Binance and CoinGecko market feeds, Isolation Forest, XGBoost, and TensorFlow LSTM/GRU neural networks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
